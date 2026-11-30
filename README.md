@@ -63,7 +63,7 @@ Software is released under the MIT licence. Where a tool was built with AI help,
 | [UselessTools](https://github.com/iliya-radulov/UselessTools) | My personal toolbox of small scripts I use all the time: PDF viewer, image tools (Pillow), web scrapers, book analyzer, diagram-to-Mermaid converter, string art. Built with AI help (Claude) | [10.5281/zenodo.23153750](https://doi.org/10.5281/zenodo.23153750) |
 | [origin_data_rescue](https://github.com/iliya-radulov/origin_data_rescue) | Recovers data from Origin project files (opj, opju) as CSV. Early and experimental | [10.5281/zenodo.24630331](https://doi.org/10.5281/zenodo.24630331) |
 | [odenwald-monitor](https://github.com/iliya-radulov/odenwald-monitor) | Live map of 30 stations on five Odenwald rail lines, with delays and weather risk | [10.5281/zenodo.24631020](https://doi.org/10.5281/zenodo.24631020) |
-| [lianes_lib_project](https://github.com/iliya-radulov/lianes_lib_project) | A library database in MySQL and Python, grown from a course assignment | none |
+| [lianes_lib_project](https://github.com/iliya-radulov/lianes_lib_project) | A library database in MySQL and Python with a Streamlit app, grown from a course assignment. Built with AI help (Claude) | [10.5281/zenodo.24695372](https://doi.org/10.5281/zenodo.24695372) |
 
 ## Background
 
